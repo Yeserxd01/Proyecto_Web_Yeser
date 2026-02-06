@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mis Actividades - Modulo III</title>
+</head>
+<body>
+    <h1>Listado de Actividades de Enfoque</h1>
+    <ul>
+        {% for act in actividades %}
+            <li><strong>{{ act.titulo }}</strong>: {{ act.descripcion }}</li>
+        {% empty %}
+            <li>No hay actividades registradas aún.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
